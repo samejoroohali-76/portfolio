@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam's Portfolio</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Sam's Portfolio</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#home">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="text-center">
+        <h1 class="display-4">Hi, I'm Sam!</h1>
+        <p class="lead">Welcome to my portfolio website!</p>
+        <button class="btn btn-primary">Learn More</button>
+    </section>
+
+    <section id="about" class="container mt-5">
+        <h2 class="text-center">About Me</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUSExMVFhUWFhYZGBcWEhcYFxsXGBcXGRgXGBgYHCggGhsnGxUXITEhJSk3Li8uGCAzODMtOCgtLisBCgoKDg0OGBAQGC4mHyU3LS41LS0tLTItNS0tLTguLS0tLy01Ly4tLS0tLS03LS4tNS8tLi0tLy0tLy0tLS01Lf/AABEIAPYAzQMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABgcDBAUCAQj/xABBEAACAQIDBAcFBQUIAwEAAAABAgADEQQSIQUxQVEGByJhcYGREzJCUqEUI7HB0WJygpLwFSQzU3OiwuE0srMW/8QAGgEBAAIDAQAAAAAAAAAAAAAAAAQFAQIDBv/EADIRAAICAQMCAgcHBQAAAAAAAAABAgMRBBIhMUEFURMiYXGBwfAUIzKRsdHxBiQzQqH/2gAMAwEAAhEDEQA/ALxiIgCIiAIiIAiIgCIiAIiIAiauM2jSpC9Soq+J19N84lLpEcRVFLDKcu96rCwVeNhzO4X/ACmkrIp4zydI1Sks448ySxMa1l3Zh6iZJucxERAEREAREQBERAEREAREQBERAEREAREQBOHtXbYp4mjQuADmeoeShWyjzK/TvnraPSjDUWys92G8IL28ZX3S3atOpXNVWOVgoUWOa4GoCjU+UjXXpL1XyS9Pp3J+suCbY3pbTpU1Y9p3UMqD4VYXXMeBtYyL7Q6R4mrvqCkp+FdDby7XrODQZjuBzcOJ05d9hMVVmHwknxA/GQp3zlxkn16auHbkz1SDrmLHmR+ZM8rVYCwJAPAG01PtdveR17yAR6qTbzm3RCkZi6hfmLDd3c5xJGDC+KK7w9uY1+gOb6SUdE9qm2YYmplvawQOg7iS179wF5xlx9E+6q3G64DXA52Ise/Wa52tTL6IadbdwysBwNvfHiARwtN4ycXlGs4Kawy5MJXDqGDK3eu704eEzSp9ldIKtGpnBuD7yfCR3d/fLL2VtOniED0zfmOIPIiWVN6s47lRfp3W89jdiIncjCIiAIiIAiIgCIiAIiIAiIgCeKoBU3NhbXW2nHXhPcwY5VNNs3u2JYc1GpHgQLecw+hldSvtv45n7NCitOkdxVFDOODcwDw5jWcOlspi2YgKTpc6m2+wA9Z7fbTVK5dl0Ubr/G+pPkoAHcxmvtTaTNlt2RnHHXW4Nz4EynnJyeS+rhtjgY0/BRN2VhY3Fy9/6HnMqbcFstdWptzyfkRNDZdA1KiOv+dr+4AHF/5T/MJYL4dTvE5s3bS6leYvHpfsvn77EfQjTymnjaDgByBkbUMuqk9/7XjrLJfZ1M6FQfEA/iJhobHppmUKMj70t2b8wOGnLugekRWJW2/jqIqnMLHX8fWWJhtgImamQHpMbqrC5RuNieB/LfrNHaHQ5Dc0iVPLevodfr5TO4zuRHNnY9lGYntIQc3dwby4+F+6W50aWjVpriEpqjnR8gy9ob7gb+evOUzisM9FyjixtY8QVP4iWJ1RY0vRqqfhNM3vvLKQT/sElaV+vgia2P3e5difxESyKcREQBERAEREAREQBERAEREATFiqWdGT5lI9RaZYgH58pYl6bVFde0Hs3CxVVUj1UzHisSz2GgAN7eRkt6zNh+yr/aFH3dY691QDUfxAX8Q0iWEw5qOtNd7EAefHy3+Up5w2SaZ6GqanFSRMOilFkwrVFQu7MSqXAvaygXO4XF78pk/srH1O1Uxi0j8lJLqO69xfzvJFhaApoqLuUADykSwXSIV8RWpNiKlAUdWyDD5EGcJZzVu1RgT2slgNQM2hOK63N8HKdiXLJHsqhXQFa1Vau7KwTI3eGANuW6b0+JQqoMtXKWHxICFYcGCkkr3rc2N9SLGfZrJOLwzVNNZRydrfbS1sP7ALbfULlifACwHr5TW2ftTFJUWli6IAY2WrS1TMdwYXNrnS+nDTjNnb+3kwwF7Fm3ZmyqBwLMATqQbBQWNjYWBI2sFiapt7WkFzXyvTcuhI3o2ZVdHFj2WUbjroRNlCTW7HBnclwyG9Y9TLXoHmjg+GZbfiZOOqvZxpYQuRY1XuP3FAVfqGPnI1jujx2htIUzcUKFNPasNNWLN7NT8zDL4AE8r2tSphQFUAAAAAbgBoAO6S9LX/ALsjay1bFWuvc9REScVoiIgCIiAIiIAiIgCIiAIiIAnxjYXn2eai3BHMEesMER29tMEfeKXUnSmFBvbW5DEDTmTOZs3AYZnXE0VymzLYDKAdxuvwsNR58dJ0cfgrmzDVbgg8jMOCwS0s+UABmDWAsL5QpNu/KJSyk23u6l5FQUFtNxWsQeRlO4rq4xVTGsoX7pqpb2xZcoRmvmNzfMAfdtvGmmstSvXtMuHq3ma7dhl1vGTo46sGbTcBYTSqVgGVT8RIHiAWt6Bj5TLNDa9LOhQUy5NrANksQbhs9wVsbG66jgJiUnKWWaQiopRRBuuXCVCuGqrfIhcMw0s5KlLkbrgG37pkm6rvtH2CrVxLOzV6xdWckswyU1z68OxYfu+E7GFDpTRXfO4UBm+Ygan1hsWSdST4mdleox2mHS5fXxNPZuP+9dRTy3du2HBYsNLsANNFAGpNgN0nGzcQXS53g2Mi9OhdgbXPAd8lGzsOUSx3nUzfR7tz8jhrtmFjqbUREsStEREAREQBERAEREAREQBERAEREAw18Mj+8L/j6ia7bLp5SANSN5JNpvRNHXF8tG6skujIRicKQSCNRvnuhStJTjcAtTXc3P8AXnOTW2bUXhmHd+m+VtmmlB8LKLOvVxnHDeGQz/8AQrQxVXDV1xRzMHpPQVag9myjRkYEgBgwuPym7tLpZgcOt3fGE8FOGy3O+wZkVfrOjjcCtQ9q4ZbgMpsw5jkR3EWmo3R9HGVy1VdLowQg2NxcBeYmY2RxhxO2yD5baM2DqtUpJUIKl1D5TvUNqqnTUgEAnmDPNPCktYC5J0E7VHZ1RvhsO/T6b518Ds9aeu9uf6TENPKx5awjlLVxrWFyzJgsKKagWFwNTbUnjNiIlokksIqW23liIiZMCIiAIiIAiIgCIiAIiIAiIgCIiAIiRDrK6Stg8OBSNqtUlVItdVAuzi4Ou4DT4u6YlJRWWdKq5WTUI9WdjbfSTDYX/FqgNa+RdXI4dkbh3mwlPdO+l9TH1Ep03qYagpA97tEk9p3yNqANygnjz04D1Az1GIcs2YsS9yTe5ucu/TnNOrpfQ+B3/hIU7pS6HoNP4dVXzLll04fBAKoVrqFAB33AGhvfXTjIV0rGIwWMXGUKjL7RVFweyWUWKOu5gQAde+1iLyU9V9q2AW9yadR01bhowG7cA9vATqdNtkLUwGIGXtKhdbEk3p9rQnmARu4znXppL1kR/tEYW+jks84MvQzpzQxqIrMtPEG4NMt7xHGnfeLa23jXfvMtn5jwlHKw7LWNwNd3A8O+WP1d9M6prU8JXZmSotqbObsri9lLHVgcp363I5yTXfl4Zy1fhu1OdfTy/YtWIiSSoEREAREQBERAEREAREQBERAEREAREQBKI6fbb+0Yqqy1GCU2FJLX3JmzHfrdsxvytLb6a7VOGwdaqt8+XLTsLnO/ZU27r5v4ZQ1YVO1YH39NOHa/6kXUS6RLrwmnmVj9y+Z8ZxnfttuY7v2d/vd0wMoJUkkj2bE3HIuQfe5/hPtV3Ltc2Wx4jWy7reN5mps5A1t2G+Neb2O+Ri56ln9TxH2SqBf/AMht4tvp0u8ycV6QdWQ7mUqfAi35yFdUIP2OoWN71zbtX09nT7/GTW9z3fj/ANSfV+BHmdY/v5Y8z87J2LAs10qEHTiLae9+yZlo1SroVdwyuwBtuYFbH3uBP0m70noNTxeLQPa1csO3uVy7AehX0nOru1z2/iuO0d1jp+EgNYeD0sZbop+Z+itibQGIw9Kuu6oitbkSNR4g3HlN2Vn1S7bs1XBOwOrVKWtza/bX6hh4tLMlhXLdFM8rqaXTa4fWBERNyOIiIAiIgCIiAIiIAiIgCIiAIiIBVvXRjtaFAglcr1CAbXa4UcOAzeplZ4mncsQL3fQc/e3Hf6c5O+s/aQq40U/Z5TQUrmY7w2Vs1uXLz8o/hcFVrD7qmxHz6KvkW3yDa1ubbPS6N7KIpo5NCmeNM+63P5Tp48JkWmdPuz7jfNzfTf8A1eechDuHQ5gCDbwtawG/zn1U3fdn3H+b9rT+uc4snRfBbPVQlsANLXqOba9wvr4SYyIdVYts9Ba3ac21/wAxtdfCS+WNf4UeX1P+afvZTPWPQy7QrGy9unSfVragKmuvdI1UpMx0ye4u4g/J48jJn1r0T9rVgB2sOF1AOq1CePcZG9hbObEVlTNk+7bcqk3BAy2uOAvIVvE3kv8ATT/t4v2foY9lYuphqyV1FjTs1zY3yrqtxc2NiPAz9Fqbi8ozbmwzh6Rq+2uAVFiljdmAFrHXUjT6y2Ohe1amJwlOrUWz6qTwbKbZx3G3reddNNPOCt8TW5Rn8P2+Z3IiJLKcREQBERAEREAREQBERAEREAREQCiut/G1qeNztS7IKBMy9h1Ttanc1yWHdfuk16P42nXopWp2KsARu05r3EG48pPK9BXGV1VhyYAj0M5m0dmKq5qSKuXeqqACPAcR+shaijctyLKrWJpQax2Ke6w9mexrnEqTkqrZgBcBwVB4jeLG3cxkco1UYDVvcfQgA8e/vlu9IdljE4d6Ol2F1JAIDjVTrwv9CZVFanUoH2da6MFbTJbTTUbgRrvEjweUW+ntWNrZaHVrVy4GkV51Rr/qNykzouzC5sB4a/WQPq7xaNg1X2gJDuNWAb3r7rk8ZKa2NAHaqADvZQJZ1r1Eed1Ukr5893+pB+tUZqtBgt7pWF78glh5yIbHrGniMO4Cqc6gnP8ACXIb4teyx9ZJesLG0qzUBTPtMi18xQ3AzKthcCxvY7jOP0V2EcRVXNTIpoSXJzcLFUHiT6A+cLULE3kvdDOL0kZZ45/VlkbU6IJtCmEqVHRFcHsWBYgG2p4C992/wkq2Ns1cNQp0ELFaa2Ba2Y8bmwA48pnwdHKgXjbXxO+ZpKprUIrzKK66U3jPAiInU4CIiAIiIAiIgCIiAIiIAiIgCIiAIiIBX20Ns06buAbjO1hbvO7ukU27WOJBDWHy6A5fI7/68mJq53d/mZj6kn85i17pMp0FVeeM58yi1HjGptkmnjHTHs7nK2Zs51UioVvmNrAWtYeFtbzaXCDn9Ju0FLsEQFmYgADmdwvPWPwzUnamw7SHKbH6i/CSoRUEoLsQb7rL5yumuW/hk5uJ2cGZTewAcHmcwtpwHGSPoxjjQy0kQMuYZV5kkaX5k85xkCnx79/1m9ss2rUjyq0z6OJynp65bm48s71+IaiMYVqbUY9F73z7+vcueIiVx6QREQBERAEREAREQBERAEREAREQBERAE1tp1slGq/y03b0UmbM43TCtlwdY81y/zEL+c2istI52y2wk/JMqZNwhlvv3cv1n0Cear2F5bnkCVdXeCD4hqltKK6fvvcD/AGhvUTF0/wANkxmbhUpq38S3Q/RV9ZJerjB5MGHO+q7OfC+Vfot/Oc/rPoaYeryZ0/nUEf8AoZCVmb/+F1PT7dD7ev18CDlRMuGNnU8mX8RMc+pvHiJNfQpl1LviIlMeyEREAREQBERAEREAREQBERAEREAREQBIx1iVbYS3zVFHpdv+Mk8gvWQ1QmkgIKWLZdL5hcXv4Nu751pWZoi62WKJfl+ZCZo4qrfduE2K4fcEYeX6TzhsK+ZWKGwYE37IIBuRcy0yjzMYsu3ZWF9lRpUvkpovooE4HWTTvgi3yVKbepy/8pIdnYsVaSVQCA6hgD3zhdYZb7GygCzOgJJtYBgwP8ygecq68+kXvPT34+zyx0x8is0a4vMlIdoeI/GadOnUXcpI7hceom5QpufhK95/ISzbR5fa8l3RNDYNcvh6bMbkrqeZGn5TflQ1h4PXxluSfmIiJg2EREAREQBERAEREAREQBERAEREASKdPMF939pLALSU57/LfeO/ukrkR6wNtexprTU4hSxzM9DCivlUbgc5CqSbG5uezu1BmVNw9ZD0Cv8Au30ZAf7ToupyVkOnwuCfQG4nzZ2Aq4glaKlyLXI3LfdmbcNx38pydr7VWpRYjF0sWh7Ps6+FWjiKbEaVKbKO1YgXs1uBGslfURUH97T/AEW/+gP4D1my17clHAn/AE5GNErnN8dsfx5+RatCkFVVUWCgADuAsJyOmGCethalOmuZiUIFwL5XVja/Gwnaiap4eTScFKLi+/BR1KutN2VzZlJVhcXDDeGE3MFjqVWqtGnVRqjmyqHF7/lIltvEr/aWIqGnTqf3mtZatzTPbZVL2tdQbMRu01kjwW3fZ1Ag2hUrVFIPs8Jsyk9FSDuFwpZRzUDuMyte5Z4O1v8ATUa1Fubaaz0/n5Fv7CwTUaCU2IJF723akmw9Z0JrbNxgrU1qqGAYXsylWB4hlOoImzMN55OahsW3y4EREwZEREAREQBERAEREAREQBERAEREA8VqgUXPh5ndIri+iYqEscZjlcknMmKK2J5IBkA7rSUYigHUq24zlvsmoPcqm3Ikj9Y2p9TeFjh0Kq6wejGLV6TG2JUkotUUwtYk6ha1tGsAbP43tpJn1Y9FThENRv8AEqCzcrDcq9w58T4SR4bYgvmqMXPiT5XOtu4TrgW0E5qqMZbu5Lt19tlKp6L2dz7Phn2J0IJRPT3oZUoVWq0kLIxJKqCSCTvA4qT6HSTDo90NxHsKa4jE1KACj7nCEUtedWotzUc8SNL7pP8AF4Vagsw8DxHhOUNjVF0p1SByzMAPBdR6TmqYKTkT5+I2zqjXLt37/XtPmxtljDEkV67q1gRWrGoAeBUsMwPC17d07s5mG2TYhqjlyNQLm1/MzpzphLoQpycnliIiDUREQBERAEREAREQBERAEREAREQBERAEREAREQBERAEREAREQBERAEREAREQD//Z" alt="Sam's Photo">
+            </div>
+            <div class="col-md-8">
+                <p> I am student of grade 12. I am learning to code with the help of codingal </p>
+                <p> Coding is fun and I love to code. It helps me create websites and applications.
+                    I am passionate about technology and always eager to learn new things in the field of computer science.
+
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container mt-5">
+        <h2 class="text-center">My Projects</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300" alt="Project 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 1</h5>
+                        <p class="card-text">This is my first project</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300" alt="Project 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 2</h5>
+                        <p class="card-text">This is my second project</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300" alt="Project 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 3</h5>
+                        <p class="card-text"> This is my third project </p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container mt-5">
+        <h2 class="text-center">Get in Touch</h2>
+        <form>
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea class="form-control" id="message" rows="3" placeholder="Enter your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            
+        </form>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+</body>
+
+</html>
